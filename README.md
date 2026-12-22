@@ -2,13 +2,13 @@
 
 Mostra qual ideia vem primeiro, o que falta para cada projeto ir à produção e se o custo do modelo cabe no teto.
 
-**[Abrir a demonstração](https://huggingface.co/spaces/Finish-him/painel-projetos-ia)**, sem login. A empresa, os projetos e os números são inventados. Os preços dos modelos são reais.
+**[Abrir a demonstração](https://finish-him-painel-projetos-ia.static.hf.space)**, sem login. A empresa, os projetos e os números são inventados. Os preços dos modelos são reais.
 
 ![Quatro telas do painel no celular: resumo, projeto travado, projeto liberado e custo](docs/telas.png)
 
 ## Teste em um minuto
 
-1. Em **Fases**, abra **Atas de reunião**. O piloto bateu a meta, mas custa R$ 736 por mês e o teto é R$ 400. A cancela fica fechada.
+1. Abra [Atas de reunião](https://finish-him-painel-projetos-ia.static.hf.space/#/projeto/atas). O piloto bateu a meta, mas custa R$ 736 por mês e o teto é R$ 400. A cancela fica fechada.
 2. Em **Comparar modelos**, escolha um mais barato. O custo passa a caber no teto, e a medida some: outro modelo, outro teste.
 3. Registre a medida nova. Se ela bater a meta, a cancela abre e o projeto pode ir para a produção.
 
