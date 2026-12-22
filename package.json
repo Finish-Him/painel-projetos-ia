@@ -1,0 +1,28 @@
+{
+  "name": "painel-projetos-ia",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "dev": "bun ./index.html",
+    "build": "bun build --production --compile --target=browser ./index.html --outdir=dist",
+    "test": "bun test",
+    "typecheck": "tsc --noEmit",
+    "lint": "oxlint --deny-warnings .",
+    "publicar": "bun run build && hf upload Finish-him/painel-projetos-ia space . --type space && hf upload Finish-him/painel-projetos-ia dist/index.html index.html --type space"
+  },
+  "dependencies": {
+    "@fontsource-variable/bricolage-grotesque": "5.3.2",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/bun": "1.4.5",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "oxlint": "1.97.0",
+    "typescript": "7.0.2"
+  },
+  "packageManager": "bun@1.4.5"
+}

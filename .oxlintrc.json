@@ -1,0 +1,13 @@
+{
+  // `plugins` substitui o conjunto padrão: liste todos. Regra só se desliga com o motivo escrito aqui.
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": ["typescript", "react", "jsx-a11y"],
+  "categories": { "correctness": "error", "suspicious": "warn" },
+  "rules": {
+    "react/exhaustive-deps": "error",
+    "react/rules-of-hooks": "error",
+    // jsx "react-jsx" (runtime automático): não há `import React`; a regra só daria falso positivo.
+    "react/react-in-jsx-scope": "off"
+  },
+  "ignorePatterns": ["dist/**", "node_modules/**"]
+}
